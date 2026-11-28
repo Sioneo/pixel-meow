@@ -7,8 +7,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <title>Pixel Meow</title>
-  <script type="module" crossorigin src="./assets/index-Osvwsnh5.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dt7PRdfy.css">
+  <script>
+  (function(){
+    if(typeof globalThis==='undefined'){window.globalThis=window;}
+    if(!Array.prototype.flat){Array.prototype.flat=function(d){var dp=d===undefined?1:Number(d)||0;var out=[];(function f(a,k){for(var i=0;i<a.length;i++){if(i in a){var v=a[i];if(k>0&&Array.isArray(v))f(v,k-1);else out.push(v);}}})(this,dp);return out;};}
+    if(!Object.fromEntries){Object.fromEntries=function(it){var o={};if(it){for(var r=it[Symbol.iterator](),n=r.next();!n.done;n=r.next()){if(n.value)o[n.value[0]]=n.value[1];}}return o;};}
+    if(!Promise.allSettled){Promise.allSettled=function(ps){return Promise.all(Array.prototype.map.call(ps,function(p){return Promise.resolve(p).then(function(v){return{status:'fulfilled',value:v};},function(e){return{status:'rejected',reason:e};});}));};}
+    if(!String.prototype.replaceAll){String.prototype.replaceAll=function(s,r){if(s instanceof RegExp){if(!s.global)throw new TypeError('replaceAll needs global RegExp');return this.replace(s,r);}return this.split(String(s)).join(String(r));};}
+  })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-Sf4x9EYv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BNLZnX2H.css">
 </head>
 <body>
   <div id="app"></div>
